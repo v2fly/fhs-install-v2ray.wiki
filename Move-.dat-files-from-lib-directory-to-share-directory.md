@@ -1,11 +1,11 @@
 ## 將 .dat 文檔由 lib 目錄移動到 share 目錄
 
-如果你需要將 `/usr/loacl/lib/v2ray/` 移動到 `/usr/loacl/share/v2ray/`。
+如果你需要將 `/usr/local/lib/v2ray/` 移動到 `/usr/local/share/` 下。
 
 ### 移動目錄
 
 ```
-# mv /usr/loacl/lib/v2ray/ /usr/loacl/share/v2ray/
+# mv /usr/local/lib/v2ray/ /usr/local/share/
 ```
 
 ### 修改單元檔案
