@@ -1,5 +1,9 @@
 ## 將 .dat 文檔由 lib 目錄移動到 share 目錄
 
+目前已無需移動。
+
+---
+
 如果你需要將 `/usr/local/lib/v2ray/` 移動到 `/usr/local/share/` 下。
 
 ### 修改腳本
