@@ -94,4 +94,5 @@ $ curl -O https://raw.githubusercontent.com/v2fly/fhs-install-v2ray/master/insta
 
 ### 注意事項
 
-你可能會對多文檔配置結構感到困惑，如果你仍希望使用原有的 `config.json`，請移除這些對你而言多餘的文檔，然後添加你的 `config.json`。
+1. 你可能會對多文檔配置結構感到困惑，如果你仍希望使用原有的 `config.json`，請移除這些對你而言多餘的文檔。
+2. 如果你不打算通過 systemd 來管理 V2Ray，請自行處理 `V2RAY_LOCATION_ASSET`。
