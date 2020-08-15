@@ -22,7 +22,7 @@ User=v2ray
 1. `/etc/letsencrypt/live/example.com/fullchain.pem`。
 2. `/etc/letsencrypt/live/example.com/privkey.pem`。
 
-如果你使用 Debian 發行版，在安裝 Cerbot 後，`renew` 是會定期執行的。
+如果你使用 Debian 發行版，在安裝 Certbot 後，`renew` 是會定期執行的。
 
 建立 V2Ray 專用的證書文檔目錄：
 
