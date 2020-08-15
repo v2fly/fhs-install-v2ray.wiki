@@ -3,5 +3,5 @@
 請執行：
 
 ```
-# touch /usr/local/lib/v2ray/.undat
+# touch /usr/local/share/v2ray/.undat
 ```
