@@ -1,5 +1,6 @@
-[![zh-TW](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/tw.png)](https://github.com/v2fly/fhs-install-v2ray/wiki/Home)
-[![zh-CN](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/cn.png)](https://github.com/v2fly/fhs-install-v2ray/wiki/Home-zh-CN)
+[**简体中文**](https://github.com/v2fly/fhs-install-v2ray/wiki/Home-zh-CN)
+
+[**繁體中文**](https://github.com/v2fly/fhs-install-v2ray/wiki/Home)
 
 * * *
 
