@@ -20,7 +20,7 @@ DAT_PATH='/usr/local/share/v2ray/'
 # mv /usr/local/lib/v2ray/ /usr/local/share/
 ```
 
-### 修改单元文件
+### 修改 systemd 单元文件
 
 ```
 # systemctl edit v2ray.service
